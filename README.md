@@ -4,7 +4,7 @@
 
 ## Windows 版本
 
-這裡是霧嶺的公開版本公告站。[前往發行頁](https://github.com/ErttyOuO/MistNote-Releases/releases)查看已公開的版本。[下載 v4.5.2 Windows 安裝程式](https://github.com/ErttyOuO/MistNote-Releases/releases/download/v4.5.2/MistNote-4.5.2-Setup.exe)。請勿將 GitHub 自動附加的 Source code 壓縮檔當成安裝程式。
+這裡是霧嶺的公開版本公告站。[前往發行頁](https://github.com/ErttyOuO/MistNote-Releases/releases)查看已公開的版本。[下載 v4.6.1 Windows 安裝程式](https://github.com/ErttyOuO/MistNote-Releases/releases/download/v4.6.1/MistNote-4.6.1-Setup.exe)。請勿將 GitHub 自動附加的 Source code 壓縮檔當成安裝程式。
 
 目前 Windows x64 版本使用 Python 3.12、Windows Python 啟動器、相關 Python 套件與 Microsoft Edge WebView2。使用本機 AI 時另需準備模型與服務。下載前請先查看該版本的環境說明。
 
